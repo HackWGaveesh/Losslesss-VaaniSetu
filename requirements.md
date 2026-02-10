@@ -682,11 +682,13 @@ Create India's first comprehensive, voice-first AI platform that empowers rural 
 
 ### Contact Information
 
-**Team VaaniSetu**  
-Hackathon Track: Student Track — Challenge 6  
-Project Repository: [GitHub URL]  
-Demo Video: [YouTube URL]  
-Presentation Deck: [Google Slides URL]
+## **Team Lossless**
+
+**Hackathon Track:** Student Track — Challenge 6  
+
+**Project Repository:**  
+[GitHub — Losslesss-VaaniSetu](https://github.com/HackWGaveesh/Losslesss-VaaniSetu)
+
 
 ---
 
